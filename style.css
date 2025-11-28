@@ -1,0 +1,236 @@
+
+:root {
+ --backgroun-color:#121212;
+  --primary-color:#1e1e1e;
+  --secondary-color:#4a4d57;
+  --accent-color:#00ffca;
+  --text-color:#f9f9f9;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16pt;
+  color: var(--text-color);
+ 
+
+}
+
+
+body {
+  background: var(--backgroun-color);
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 20px;
+}
+
+h1 {
+   color: var(--accent-color);
+  font-size: clamp(2rem , 5vw +1rem ,5rem);
+  font-weight: 800;
+  margin-top: clamp(1em,2vw,2em);
+  margin-bottom: clamp(1em,2vw,2em);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.wrapper {
+  width: 700px;
+  max-width: 100%;
+}
+
+form, .top-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  background-color: var(--primary-color);
+  padding: clamp(1.4em,0.5vw,2em) clamp(1em,0.5vw,2em);
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  background: none;
+  border: 2px solid var(--secondary-color);
+  border-radius: 10px;
+  padding: 10px;
+  color: var(--text-color);
+  font-family:'poppins' sans-serif ;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+input:focus{
+  outline: none;
+}
+textarea:focus{
+  outline: none;
+}
+button:focus{
+  outline: none;
+}
+
+textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+button {
+  background-color: var(--accent-color);
+  border: none;
+  border-radius: 10px;
+  color: var(--background-color);
+  font-weight: 700;
+  padding: 10px 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.note {
+  background-color: var(--primary-color);
+  border-left: 5px solid var(--accent-color);
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+ 
+}
+
+.note h2 {
+  margin-bottom: 8px;
+  font-weight: bolder;
+  font-size: clamp(1rem,calc(7vw +1rem),2rem);
+  color: var(--accent-color);
+}
+
+.note p {
+  margin-bottom: 5px;
+  color: var(--secondary-color-2);
+  
+  font-size: clamp(1.8rem,calc(5vw +1rem),2rem);
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+}
+
+.note small {
+  color: var(--secondary-color);
+  font-size: 0.8rem;
+}
+
+.delete-btn {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: 200ms ease;
+}
+
+.delete-btn:hover svg{
+  fill: red;
+}
+.edit-button{
+ position: absolute;
+  top: 40px;
+  right: 1px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: 200ms ease;
+  
+  
+}
+.edit-button svg{
+  
+  transition: 200ms ease;
+}
+.edit-button:hover svg{
+  fill: var(--accent-color);
+  scale: 1.1;
+
+}
+.edit-input{
+  box-sizing: border-box;
+   padding: 0 clamp(0.25em,0.5vw,0.95em);
+  width: 100%;
+  background: none;
+  border-radius: 1000px;
+  font:inherit ;
+  border: 1px solid var(--secondary-color) ;
+  color: var(--text-color);
+  text-align: start;
+  caret-color: var(--accent-color);
+}
+.edit-input:focus{
+  outline: none;
+}
+
+.top-controls {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#search-input {
+  flex-grow: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid var(--secondary-color);
+  background: none;
+  color: var(--text-color);
+}
+
+#clear-all {
+  padding: 10px 20px;
+  margin-left: 10px;
+}
+
+body.dark {
+  --backgroun-color:#121212;
+  --primary-color:#1e1e1e;
+  --secondary-color:#4a4d57;
+  --accent-color:#ff00eaf8;
+  --text-color:#f9f9f9;
+}
+
+body.light {
+--backgroun-color:#f9f6f3;
+  --primary-color:#ffffff;
+  --secondary-color:#a0a5b1;
+  --secondary-color-2:#4a4d57;
+  --accent-color:#ff00ea;
+  --text-color:#1a1a1a;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+@media (max-width:500px){
+.top-controls{
+  position: unset;
+  text-align: center;
+  flex-direction: column;
+  margin-top: 10px;
+  padding: 15px;
+  height: auto;
+}
+#clear-all{
+  width: 55vw;
+
+}
+}
+
